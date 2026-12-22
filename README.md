@@ -1,25 +1,19 @@
-# 🎈 Blank app template
+# ✋ Sign Language Classifier — CNN Sign Language Alphabet
 
-A simple Streamlit app template for you to modify!
+Application Streamlit qui reconnaît les lettres de l'alphabet en langue des signes américaine à partir d'une image de main. Elle utilise un réseau de neurones convolutif (CNN) entraîné sur le dataset **Sign Language MNIST** (25 classes, images 28 × 28 en niveaux de gris ; les lettres J et Z sont exclues).
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
-
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
+## Lancement local
 
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://sign-mnist-cnn.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Déploiement sur Streamlit Community Cloud
 
-2. Run the app
+1. Pousser `streamlit_app.py` et `requirements.txt` dans le dépôt.
+2. Cliquer sur **Reboot** dans Streamlit Cloud.
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+Le premier démarrage est plus long : téléchargement des CSV (environ 38 Mo) puis entraînement du CNN sur processeur.

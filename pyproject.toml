@@ -1,11 +1,16 @@
 [project]
-name = "blank-app-template"
+name = "sign-mnist-cnn-streamlit"
 version = "0.1.0"
-description = "A simple Streamlit app template."
+description = "Reconnaissance de lettres de la langue des signes (Sign Language MNIST) avec un CNN."
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
     "streamlit>=1.61.1",
+    "tensorflow>=2.16",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "pillow>=10",
 ]
 
 [tool.uv]
